@@ -4,6 +4,7 @@ import { GRADE_5_LESSONS } from '../data/curriculum5';
 import { GRADE_6_LESSONS } from '../data/curriculum6';
 import { MEB_PLATFORMS } from '../data/mebLinks';
 import { PORTAL_IMAGES } from '../data/assets';
+import { SafeImage } from './SafeImage';
 import { GradeLevel } from '../types';
 import { ActiveTab } from './TopBar';
 import { playClick } from '../utils/sound';
@@ -66,10 +67,10 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
         </div>
 
         <div className="lg:col-span-5 bg-slate-100 min-h-[240px]">
-          <img
+          <SafeImage
             src={PORTAL_IMAGES.classroom}
             alt="Bilişim teknolojileri sınıfında akıllı tahta ve öğrenciler"
-            referrerPolicy="no-referrer"
+            fallbackTitle="5. ve 6. Sınıf BTY Portalı"
             className="w-full h-full object-cover"
           />
         </div>

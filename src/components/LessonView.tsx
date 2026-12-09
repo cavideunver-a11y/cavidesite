@@ -13,6 +13,7 @@ import { GradeLevel, LessonUnit } from '../types';
 import { GRADE_5_LESSONS } from '../data/curriculum5';
 import { GRADE_6_LESSONS } from '../data/curriculum6';
 import { PORTAL_IMAGES } from '../data/assets';
+import { SafeImage } from './SafeImage';
 import { LessonInteractiveWidget } from './LessonInteractiveWidget';
 import { playClick, playError, playSuccess } from '../utils/sound';
 
@@ -257,10 +258,10 @@ export const LessonView: React.FC<LessonViewProps> = ({
               </div>
 
               <div className="md:col-span-5 bg-slate-100 min-h-[200px] relative">
-                <img
+                <SafeImage
                   src={heroImage}
                   alt={currentLesson.title}
-                  referrerPolicy="no-referrer"
+                  fallbackTitle={currentLesson.title}
                   className="w-full h-full object-cover"
                 />
               </div>

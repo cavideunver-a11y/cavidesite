@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Eye, EyeOff, GraduationCap, KeyRound, Lock, User } from 'lucide-react';
 import { PortalUser } from '../types';
 import { PORTAL_IMAGES } from '../data/assets';
+import { SafeImage } from './SafeImage';
 import { playClick, playError, playSuccess } from '../utils/sound';
 
 interface LoginScreenProps {
@@ -60,10 +61,10 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ users, onLogin }) => {
           </div>
 
           <div className="relative h-56 sm:h-64 lg:h-72 bg-slate-800">
-            <img
+            <SafeImage
               src={PORTAL_IMAGES.classroom}
               alt="Bilişim teknolojileri sınıfı"
-              referrerPolicy="no-referrer"
+              fallbackTitle="İHO Bilişim Akademisi"
               className="w-full h-full object-cover"
             />
           </div>

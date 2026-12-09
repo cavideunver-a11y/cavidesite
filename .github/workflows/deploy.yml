@@ -24,9 +24,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: "npm"
       - name: Bağımlılıkları Yükle
-        run: npm ci
+        run: npm install
       - name: Projeyi Derle
         run: npm run build
       - name: GitHub Pages Artifaktını Yükle

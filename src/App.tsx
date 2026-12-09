@@ -44,7 +44,12 @@ export default function App() {
       const localRaw = localStorage.getItem(SESSION_KEY);
       const sessRaw = sessionStorage.getItem(SESSION_KEY);
       const raw = localRaw || sessRaw;
-      if (raw) return JSON.parse(raw) as PortalUser;
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed.username === 'string' && typeof parsed.role === 'string') {
+          return parsed as PortalUser;
+        }
+      }
     } catch {
       // ignore storage errors
     }
@@ -58,7 +63,10 @@ export default function App() {
   const [completedUnits, setCompletedUnits] = useState<string[]>(() => {
     try {
       const raw = localStorage.getItem(COMPLETED_KEY);
-      if (raw) return JSON.parse(raw) as string[];
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) return parsed as string[];
+      }
     } catch {
       // ignore
     }
@@ -68,7 +76,12 @@ export default function App() {
   const [highScores, setHighScores] = useState<GameHighScores>(() => {
     try {
       const raw = localStorage.getItem(SCORES_KEY);
-      if (raw) return { ...DEFAULT_SCORES, ...JSON.parse(raw) };
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          return { ...DEFAULT_SCORES, ...parsed };
+        }
+      }
     } catch {
       // ignore
     }

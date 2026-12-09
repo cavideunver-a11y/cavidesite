@@ -6,9 +6,7 @@
 - **Öğretmen:** Kullanıcı Adı `ogretmen` · Şifre `bty2026`
 - **Öğrenci:** Kullanıcı Adı `ogrenci` · Şifre `56bt`
 
-Öğretmen hesabıyla giriş yaptıktan sonra üst araç çubuğundaki **Şifre & Ayarlar** bölümünden şifreleri değiştirebilirsiniz.
-
-## GitHub Pages Üzerinde Yayınlama
-1. Tüm proje dosyalarını GitHub deponuza (`main` dalına) yükleyin.
-2. Depo ayarlarından **Settings → Pages → Build and deployment → Source** alanını **GitHub Actions** olarak seçin.
-3. `.github/workflows/deploy.yml` iş akışı otomatik olarak `npm run build` çalıştırır ve `dist/index.html` çıktısını yayınlar.
+## GitHub Pages Üzerinde Yayınlama (3 Yöntem — Hepsi Desteklenir)
+1. **Klasik Yöntem (Dal Üzerinden Yayınlama - Kök Klasör):** Tüm dosyaları (özellikle `index.html` ve `docs/` klasörünü) GitHub deponuza yükleyin. **Settings → Pages → Branch: `main` / `/ (root)`** seçin.
+2. **Docs Klasörü Yöntemi:** **Settings → Pages → Branch: `main` / `/docs`** seçin.
+3. **GitHub Actions Yöntemi:** **Settings → Pages → Source: GitHub Actions** seçin; `.github/workflows/deploy.yml` projeyi otomatik derleyip yayınlar.

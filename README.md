@@ -1,11 +1,14 @@
-<div align="center">
+# İHO Bilişim Akademisi — 5. ve 6. Sınıf BTY Portalı
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+İmam Hatip Ortaokulu **5. ve 6. sınıf Bilişim Teknolojileri ve Yazılım** dersi için hazırlanmış; akıllı tahta, bilgisayar ve mobil cihazlarla tam uyumlu konu anlatımı ve eğitici oyun platformudur.
 
-  <h1>Built with AI Studio</h2>
+## Varsayılan Giriş Bilgileri
+- **Öğretmen:** Kullanıcı Adı `ogretmen` · Şifre `bty2026`
+- **Öğrenci:** Kullanıcı Adı `ogrenci` · Şifre `56bt`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Öğretmen hesabıyla giriş yaptıktan sonra üst araç çubuğundaki **Şifre & Ayarlar** bölümünden şifreleri değiştirebilirsiniz.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## GitHub Pages Üzerinde Yayınlama
+1. Tüm proje dosyalarını GitHub deponuza (`main` dalına) yükleyin.
+2. Depo ayarlarından **Settings → Pages → Build and deployment → Source** alanını **GitHub Actions** olarak seçin.
+3. `.github/workflows/deploy.yml` iş akışı otomatik olarak `npm run build` çalıştırır ve `dist/index.html` çıktısını yayınlar.

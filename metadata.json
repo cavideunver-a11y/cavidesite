@@ -1,0 +1,6 @@
+{
+  "name": "İHO Bilişim Akademisi",
+  "description": "İmam Hatip Ortaokulu 5. ve 6. sınıf Bilişim Teknolojileri ve Yazılım dersi konu anlatımları, eğitici oyunlar ve MEB dijital platform bağlantıları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

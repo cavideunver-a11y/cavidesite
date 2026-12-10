@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: "20"
       - name: Bağımlılıkları Yükle
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Projeyi Derle
         run: npm run build
       - name: GitHub Pages Artifaktını Yükle
